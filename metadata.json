@@ -1,0 +1,6 @@
+{
+  "name": "Jungle Rush",
+  "description": "A 3D endless runner game through an ancient overgrown jungle temple with dynamic obstacles, power-ups, procedural audio, and responsive desktop & mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
